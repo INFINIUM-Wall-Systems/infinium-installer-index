@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "builtAt": "2026-11-30T22:37:28Z",
+  "builtAt": "2026-12-02T06:55:39Z",
   "counts": {
-    "installers": 74,
-    "contacts": 224,
-    "territoryRows": 18125,
+    "installers": 77,
+    "contacts": 238,
+    "territoryRows": 18217,
     "duplicateTerritoryRows": 0,
-    "installersWithTerritory": 55,
+    "installersWithTerritory": 58,
     "installersWithoutTerritory": 19,
     "countiesCovered": 3193,
     "byStatus": [
       {
         "status": "CONFIRMED BY PARTNER",
-        "installers": 56
+        "installers": 59
       },
       {
         "status": "DORMANT - NO RESPONSE",
@@ -33,7 +33,7 @@
     ]
   },
   "gaps": {
-    "noQuoting": 24,
+    "noQuoting": 25,
     "noScheduling": 28,
     "neither": 22
   },
@@ -75,7 +75,7 @@
     }
   ],
   "files": {
-    "installers.json": "bea6919c3bf1791ae96d0cf127e6d9f332322653950a16029d9ea712511288b1",
-    "territory.json": "7ba3870a42916e1abf803d27d5f33d7aa442909233016a2f7cbce69fec445d62"
+    "installers.json": "b4598ec40d280d528fe5e39dfce861ff2b8e3a8ff18a147d91ddb9c5dff87201",
+    "territory.json": "611741bfd914665ed36e700d9644c0edcf2dca93af00d21e457fccbd57f2d2a5"
   }
 }
