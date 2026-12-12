@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "builtAt": "2026-12-11T02:38:21Z",
+  "builtAt": "2026-12-12T02:29:34Z",
   "counts": {
     "installers": 77,
     "contacts": 238,
@@ -75,7 +75,7 @@
     }
   ],
   "files": {
-    "installers.json": "b4598ec40d280d528fe5e39dfce861ff2b8e3a8ff18a147d91ddb9c5dff87201",
+    "installers.json": "30c2729ca9fb55636b8645720be224e9beceea74bc131dbdd953e6c516bcfc20",
     "territory.json": "611741bfd914665ed36e700d9644c0edcf2dca93af00d21e457fccbd57f2d2a5"
   }
 }
